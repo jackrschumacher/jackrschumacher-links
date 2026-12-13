@@ -5,6 +5,14 @@ A collection of my links for easy sharing.
 
 [links.jackrschumacher.com](https://links.jackrschumacher.com)
 
+## Cloning (including submodules)
+
+```bash
+git clone --recurse-submodules git@github.com:jackrschumacher/jackrschumacher-links.git
+```
+
+
+
 ## Updating the LucentLink theme
 
 ```
